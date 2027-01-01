@@ -1,0 +1,8 @@
+Build/
+Resources/Personal.json
+*.xcuserstate
+xcuserdata/
+!Resources/Assets.xcassets/**/Contents.json
+!Resources/Assets.xcassets/Contents.json
+!Resources/Sample.json
+!Resources/Tutor.json

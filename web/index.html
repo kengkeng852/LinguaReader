@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LinguaReader</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="library.css"><link rel="icon" href="icon.png"><body class="home">
+<header><strong><img src="icon.png" width="36" height="36" alt="">LinguaReader</strong>
+<button id="homeBtn" onclick="library()"><i data-lucide="library"></i>Library</button><button onclick="vocab()"><i data-lucide="book-marked"></i>Word bank</button><button onclick="homeReview()"><i data-lucide="layers"></i>Review</button>
+<button class="readerImport" onclick="imports()"><i data-lucide="plus"></i>Import book</button></header>
+<section id="home"></section>
+<main><nav><button class="back" aria-label="Back to library" onclick="library()"><i data-lucide="chevron-left"></i></button><button id="book" onclick="chapters()"></button><div id="modes"></div><aside><button aria-label="Reading settings" onclick="settings()">Aa</button><button id="mark" aria-label="Bookmark chapter" onclick="bookmark()"></button></aside></nav>
+<section id="banner"><div id="scene"></div><div id="heading"></div></section>
+<div class="spread"><article></article><div id="shade"></div><section id="guide" aria-label="B1 reading guide"></section></div><footer></footer></main>
+<dialog><form method="dialog"><button aria-label="Close"><i data-lucide="x"></i></button></form><div id="panel"></div></dialog>
+<script src="lucide.min.js"></script><script src="scene.js"></script><script src="fflate.js"></script><script src="epub.js"></script><script src="tutor.js"></script><script src="shelf.js"></script><script src="app.js"></script></html>

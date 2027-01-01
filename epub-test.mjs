@@ -1,0 +1,25 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+const browser=await chromium.launch({channel:'chrome'})
+try{
+ const p=await browser.newPage()
+ p.setDefaultTimeout(6000)
+ p.on('pageerror',console.error)
+ await p.goto('http://127.0.0.1:48731/#read')
+ await p.click('.hint')
+ await p.waitForSelector('.quote')
+ await p.screenshot({path:'/tmp/gram.png'})
+ await p.click('.guideHead button')
+ await p.click('.term button:last-child')
+ await p.reload(); await p.waitForSelector('.term'); await p.click('text=Word bank')
+ await p.fill('#query','last')
+ await p.click('text=Got it')
+ await p.getByText('Known',{exact:true}).click()
+ await p.click('text=Relearn')
+ await p.keyboard.press('Escape')
+ await p.click('.readerImport')
+ await p.setInputFiles('input[type=file]',process.argv[2])
+ await p.waitForFunction(()=>b.id!=='hp1'||!['Reading book…',''].includes($('[role=alert]')?.textContent),null,{timeout:30000})
+ console.log(await p.evaluate(()=>[$('[role=alert]')?.textContent,b.title,b.chapters.length,b.chapters.reduce((a,pg)=>a+pg.paragraphs.length,0)]))
+ assert(await p.evaluate(()=>b.id!=='hp1'))
+}finally{await browser.close()}

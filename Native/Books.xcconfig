@@ -1,0 +1,3 @@
+// A fresh checkout ships only the sample. Override locally to bundle private editions.
+EXCLUDED_SOURCE_FILE_NAMES = $(inherited) Personal*.json
+#include? "LocalBooks.xcconfig"

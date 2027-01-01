@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 360">
+<defs>
+<pattern id="s" width="139" height="122" patternUnits="userSpaceOnUse"><path d="M42 27v5m-2-2.5h4" stroke="#fff2c7"/><g fill="#ded8ff"><circle cx="15" cy="56" r="1"/><circle cx="115" cy="27" r=".7"/><circle cx="79" cy="68" r="1.4"/><circle cx="126" cy="107" r="1"/><circle cx="48" cy="93" r=".8"/></g></pattern>
+<path id="pine" d="M0 0l-8-12 4 1-5-14 5 3-1-11 6-18 6 22-3-1 5 13-5-3 6 16-5-2 2 6Z"/>
+<g id="tower"><path d="M-17 120V0H17V120M-22 2L0-63 22 2Z"/><path d="M0-62v-15l17 5-17 4" stroke="#222342" stroke-width="2"/><path d="M0 2L17 1V107H0Z" fill="#121830"/><path d="M-11 14h4v11h-4zm15 0h4v11H4zM-11 40h4v11h-4zm15 23h4v11H4z" fill="#ffd685"/></g>
+</defs>
+<path fill="url(#s)" d="M40 0h690v360H40z"/>
+<circle cx="478" cy="132" r="87" fill="#ffd58b"/>
+<path d="M325 99l13-14 10 1 14-9 28 6 6 7 50 9M523 147l21-7 32-2 17-14 13 6 14-1 17 8 52 10" fill="#f8d1ab" opacity=".7"/>
+<path d="M41 360L160 288 215 244 260 241 303 216 329 227 393 219 419 203 478 220 530 194 575 212 622 177 657 150 730 141V360Z" fill="#7874aa"/>
+<path d="M177 360L310 266 385 259 518 228 573 240 730 166V360Z" fill="#484b83"/>
+<g fill="#232548"><use href="#tower" transform="translate(386 195) scale(.72)"/><use href="#tower" transform="translate(426 152) scale(1.02)"/><use href="#tower" transform="translate(465 192) scale(.69)"/><use href="#tower" transform="translate(512 180) scale(.88)"/>
+<path d="M363 278v-44l40-21 56 17 20-29 63 20v70Z"/></g>
+<g fill="#151b39"><path d="M110 360Q270 310 363 254L386 260 434 230 478 237 541 229 572 254 730 188V360Z"/>
+<use href="#pine" transform="translate(612 286) scale(2.8)"/><use href="#pine" transform="translate(649 255) scale(1.7)"/><use href="#pine" transform="translate(704 265) scale(3.3)"/><use href="#pine" transform="translate(289 342) scale(2)"/><use href="#pine" transform="translate(238 348) scale(1.3)"/><use href="#pine" transform="translate(560 271) scale(1.3)"/></g>
+<path d="M388 255q82 11 9 26t79 23q97 6 30 19t-87 37h-68q8-21 97-30t-5-17q-161-13-63-34 73-15 8-24" fill="#9387bc"/>
+<path d="M150 360Q240 295 309 322L420 360M451 360L730 261V360Z" fill="#10152d"/>
+<g fill="#10152d"><use href="#pine" transform="translate(596 352) scale(2.8)"/><use href="#pine" transform="translate(663 319) scale(1.7)"/><use href="#pine" transform="translate(285 355) scale(1.9)"/></g>
+</svg>

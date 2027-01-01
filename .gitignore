@@ -1,0 +1,33 @@
+# Personal library, generated translations and edition-specific inputs
+*.json
+!package.json
+!package-lock.json
+!web/sample.json
+!Native/Resources/Sample.json
+!Native/Resources/Tutor.json
+!Native/Resources/Assets.xcassets/**/Contents.json
+*.epub
+*.pdf
+*.leaf
+*.zip
+terms.txt
+build.py
+# Local builds, IDE files, screenshots and recordings
+Native/Build/
+Native/Previews/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.app/
+*.xcarchive/
+*.xcresult/
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+.env*
+.DS_Store
+node_modules/
+__pycache__/
+Native/LocalBooks.xcconfig
